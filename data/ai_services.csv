@@ -9,6 +9,7 @@ ogimg.chatgpt.com,ChatGPT,OpenAI,Chat assistant,cdn,0,,hostname,Link-preview ima
 learn.chatgpt.com,ChatGPT,OpenAI,Chat assistant,web,0,,hostname,Learning / education site
 codex-cloud-backend.chatgpt.com,Codex,OpenAI,Coding assistant,agent,1,,low,Codex cloud coding agent; ChatGPT may also reach it in the background so it can overcount Codex use
 codex-cloud-environments.chatgpt.com,Codex,OpenAI,Coding assistant,agent,1,,low,Codex cloud coding agent; ChatGPT may also reach it in the background so it can overcount Codex use
+sora.chatgpt.com,Sora,OpenAI,Creative,other,0,https://openai.com/index/sora-2/,low,Sora video app host (answers with a bot check); OpenAI states Sora is no longer available; review before counting
 *.chatgpt.com,ChatGPT,OpenAI,Chat assistant,other,0,https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps,hostname,Unlisted subdomain; review before counting
 chat.openai.com,ChatGPT,OpenAI,Chat assistant,app,1,https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps,documented,Legacy ChatGPT host
 ios.chat.openai.com,ChatGPT,OpenAI,Chat assistant,app,1,https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps,hostname,iOS app
@@ -49,6 +50,13 @@ bzr.openai.com,OpenAI,OpenAI,Chat assistant,telemetry,0,https://developers.opena
 chat.gateway.unified-*.api.openai.com,ChatGPT,OpenAI,Chat assistant,other,0,,evidence,Authenticated gateway reached by ChatGPT web and apps (returns 401 without credentials); purpose unknown
 admin.openai.com,OpenAI,OpenAI,Chat assistant,portal,0,,hostname,Admin Console for Enterprise and Edu workspaces; not AI use
 edunewsletter.openai.com,OpenAI,OpenAI,Chat assistant,web,0,,evidence,ChatGPT for Education newsletter (Substack)
+support.api.openai.com,OpenAI API,OpenAI,AI platform,other,0,,evidence,Answers with OpenAI API-style errors but does not serve the /v1 API routes; purpose unknown
+videos.openai.com,OpenAI,OpenAI,Chat assistant,cdn,0,,evidence,Video file storage (answers as Azure Blob Storage)
+www.openai.com,OpenAI,OpenAI,Chat assistant,web,0,,evidence,Redirects to openai.com
+progress.openai.com,OpenAI,OpenAI,Chat assistant,web,0,https://progress.openai.com,documented,OpenAI Progress; a showcase of model progress over time
+model-spec.openai.com,OpenAI,OpenAI,Chat assistant,web,0,https://model-spec.openai.com,documented,Model Spec document
+forum.openai.com,OpenAI,OpenAI,Chat assistant,web,0,https://forum.openai.com,documented,OpenAI Forum (events and community; CNAME to a community platform)
+connect.ads.openai.com,OpenAI,OpenAI,Chat assistant,portal,0,,low,Part of OpenAI Ads for advertisers; not AI use
 *.openai.com,OpenAI,OpenAI,Chat assistant,other,0,,hostname,Unlisted subdomain; review
 *.web-sandbox.oaiusercontent.com,ChatGPT,OpenAI,Chat assistant,app,1,,low,Sandboxed apps; connectors and Codex output rendered inside ChatGPT
 oaiusercontent.com,ChatGPT,OpenAI,Chat assistant,cdn,0,https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps,documented,User-generated content
@@ -93,6 +101,9 @@ feedback.anthropic.com,Anthropic,Anthropic,Chat assistant,web,0,,hostname,
 *.mail.anthropic.com,Anthropic,Anthropic,Chat assistant,web,0,,hostname,Email links
 resources.anthropic.com,Anthropic,Anthropic,Chat assistant,web,0,,evidence,Marketing resources (redirects to anthropic.com/news)
 alignment.anthropic.com,Anthropic,Anthropic,Chat assistant,web,0,,evidence,Alignment Science Blog
+p-b.api.anthropic.com,Anthropic API,Anthropic,AI platform,api,1,,evidence,Alternate Anthropic API endpoint (answers /v1/messages the same way as api.anthropic.com); does not identify the client
+portal.anthropic.com,Anthropic,Anthropic,Chat assistant,portal,0,,evidence,Verification Portal sign-in; not AI use
+institute.anthropic.com,Anthropic,Anthropic,Chat assistant,web,0,,evidence,Redirects to anthropic.com/institute
 *.anthropic.com,Anthropic,Anthropic,Chat assistant,other,0,,hostname,Unlisted subdomain; review
 gemini.google.com,Gemini,Google,Chat assistant,app,1,https://gemini.google.com,documented,
 notebooklm.google.com,NotebookLM,Google,Research,app,1,https://support.google.com/notebooklm/answer/16164461,documented,Redirects to notebook.google.com
@@ -138,6 +149,8 @@ pplx-static-sourcemaps.perplexity.ai,Perplexity,Perplexity,Chat assistant,cdn,0,
 finance-logo.perplexity.ai,Perplexity,Perplexity,Chat assistant,cdn,0,,hostname,
 st.perplexity.ai,Perplexity,Perplexity,Chat assistant,cdn,0,,hostname,
 edge.perplexity.ai,Perplexity,Perplexity,Chat assistant,telemetry,0,,low,Returns a bare OK; background traffic of the Perplexity web app
+docs.perplexity.ai,Perplexity API,Perplexity,AI platform,web,0,https://docs.perplexity.ai/docs/getting-started/quickstart,documented,Developer docs
+experimentation-cdn.perplexity.ai,Perplexity,Perplexity,Chat assistant,telemetry,0,,hostname,Experiments / feature flags
 *.perplexity.ai,Perplexity,Perplexity,Chat assistant,other,0,,hostname,Unlisted subdomain; review
 chat.mistral.ai,Le Chat,Mistral,Chat assistant,app,1,https://chat.mistral.ai,documented,
 api.mistral.ai,Mistral API,Mistral,AI platform,api,1,https://docs.mistral.ai/api,documented,
@@ -145,6 +158,8 @@ auth.mistral.ai,Mistral,Mistral,Chat assistant,auth,0,,hostname,
 mistral.ai,Mistral,Mistral,Chat assistant,web,0,,hostname,
 console.mistral.ai,Mistral API,Mistral,AI platform,portal,0,https://docs.mistral.ai/getting-started/quickstart/,documented,Developer console (API keys)
 v2.auth.mistral.ai,Mistral,Mistral,Chat assistant,auth,0,,hostname,
+admin.mistral.ai,Mistral,Mistral,Chat assistant,portal,0,,evidence,Admin console (redirects to Mistral sign-in); not AI use
+static-assets.mistral.ai,Mistral,Mistral,Chat assistant,cdn,0,,evidence,Static assets (answers as Azure Blob Storage)
 *.mistral.ai,Mistral,Mistral,Chat assistant,other,0,,hostname,Unlisted subdomain; review
 chat.deepseek.com,DeepSeek,DeepSeek,Chat assistant,app,1,https://chat.deepseek.com,documented,
 api.deepseek.com,DeepSeek API,DeepSeek,AI platform,api,1,https://api-docs.deepseek.com/,documented,
@@ -157,12 +172,16 @@ platform.deepseek.com,DeepSeek API,DeepSeek,AI platform,portal,0,https://api-doc
 *.deepseek.com.*.cdnhwc*.com,DeepSeek,DeepSeek,Chat assistant,cdn,0,,evidence,CDN alias (CNAME) targets of DeepSeek hosts on Huawei Cloud CDN; never count
 api-docs.deepseek.com,DeepSeek API,DeepSeek,AI platform,web,0,https://api-docs.deepseek.com/,documented,Developer docs
 *.deepseek.com.eo.dnse1.com,DeepSeek,DeepSeek,Chat assistant,cdn,0,,evidence,CDN alias (CNAME) target of DeepSeek web hosts; never count
+download.deepseek.com,DeepSeek,DeepSeek,Chat assistant,download,0,https://download.deepseek.com,documented,Mobile app download page
+status.deepseek.com,DeepSeek,DeepSeek,Chat assistant,web,0,,evidence,Status page (CNAME to Flashduty)
 *.deepseek.com,DeepSeek,DeepSeek,Chat assistant,other,0,,hostname,Unlisted subdomain; review
 grok.com,Grok,xAI,Chat assistant,app,1,https://grok.com,documented,Standalone Grok; ordinary x.com traffic is not Grok
 cdn.grok.com,Grok,xAI,Chat assistant,cdn,0,,hostname,
 assets.grok.com,Grok,xAI,Chat assistant,cdn,0,,hostname,
 auth.grok.com,Grok,xAI,Chat assistant,auth,0,,hostname,
 *.email.grok.com,Grok,xAI,Chat assistant,web,0,,hostname,Email links and mail records
+livekit.grok.com,Grok,xAI,Chat assistant,app,1,,hostname,Voice / realtime (LiveKit)
+docs.grok.com,xAI API,xAI,AI platform,web,0,https://docs.grok.com/overview,documented,Grok API developer docs
 *.grok.com,Grok,xAI,Chat assistant,other,0,,hostname,Unlisted subdomain; review
 api.x.ai,xAI API,xAI,AI platform,api,1,https://docs.x.ai/developers/rest-api-reference/inference/responses,documented,
 accounts.x.ai,xAI,xAI,Chat assistant,auth,0,https://cursor.com/docs/enterprise/network-configuration,documented,Sign-in; also used by Cursor sign-in so it does not show xAI use
@@ -226,15 +245,18 @@ marketplace.cursorapi.com,Cursor,Anysphere,Coding assistant,download,0,https://c
 bedrock-runtime.*.amazonaws.com,Amazon Bedrock,AWS,AI platform,api,1,https://docs.aws.amazon.com/bedrock/latest/userguide/endpoints.html,documented,Regional; private/VPC endpoints need extra rules; DNS cannot identify the model
 api.together.ai,Together AI,Together,AI platform,api,1,https://docs.together.ai/docs/quickstart,documented,
 www.together.ai,Together AI,Together,AI platform,web,0,,hostname,
+lp.together.ai,Together AI,Together,AI platform,web,0,,hostname,Marketing landing pages (CNAME to a third-party host)
 *.together.ai,Together AI,Together,AI platform,other,0,,hostname,Unlisted subdomain; review
 elicit.com,Elicit,Elicit,Research,app,1,https://elicit.com,documented,
 status.elicit.com,Elicit,Elicit,Research,web,0,,evidence,Status page (CNAME to Instatus)
 marketing-assets.elicit.com,Elicit,Elicit,Research,cdn,0,,hostname,
+email.elicit.com,Elicit,Elicit,Research,web,0,,hostname,Email links
 *.elicit.com,Elicit,Elicit,Research,other,0,,hostname,Unlisted subdomain; review
 consensus.app,Consensus,Consensus,Research,app,1,https://consensus.app,documented,
 mcp.consensus.app,Consensus,Consensus,Research,agent,1,,hostname,MCP server
 track.consensus.app,Consensus,Consensus,Research,telemetry,0,,hostname,
 clerk.consensus.app,Consensus,Consensus,Research,auth,0,,hostname,
+www.consensus.app,Consensus,Consensus,Research,app,1,,evidence,Serves the same site as consensus.app
 *.consensus.app,Consensus,Consensus,Research,other,0,,hostname,Unlisted subdomain; review
 scite.ai,Scite,Scite,Research,app,1,https://scite.ai,documented,Visits do not necessarily mean use of its AI assistant
 www.scite.ai,Scite,Scite,Research,app,1,https://scite.ai,documented,Visits do not necessarily mean use of its AI assistant
@@ -247,6 +269,7 @@ www.midjourney.com,Midjourney,Midjourney,Creative,app,1,https://www.midjourney.c
 cdn.midjourney.com,Midjourney,Midjourney,Creative,cdn,0,,hostname,
 alpha.midjourney.com,Midjourney,Midjourney,Creative,app,1,https://updates.midjourney.com/testing-thinking-mode,documented,Midjourney Alpha website (new features tested before the main site)
 docs.midjourney.com,Midjourney,Midjourney,Creative,web,0,,evidence,Help center (CNAME to Zendesk)
+ws.midjourney.com,Midjourney,Midjourney,Creative,app,1,,hostname,Websocket for live updates
 *.midjourney.com,Midjourney,Midjourney,Creative,other,0,,hostname,Unlisted subdomain; review
 app.runwayml.com,Runway,Runway,Creative,app,1,https://app.runwayml.com,documented,
 api.runwayml.com,Runway,Runway,Creative,app,1,,low,Backend for the Runway web app
@@ -257,4 +280,9 @@ runwayml.com,Runway,Runway,Creative,web,0,,hostname,
 status.runwayml.com,Runway,Runway,Creative,web,0,,hostname,
 img.runwayml.com,Runway,Runway,Creative,cdn,0,,hostname,
 clicks.runwayml.com,Runway,Runway,Creative,web,0,,hostname,Link click tracking
+mcp.runwayml.com,Runway,Runway,Creative,agent,1,https://runway.com/mcp,documented,Runway MCP server; generates media from connected AI clients
+authentication-api.runwayml.com,Runway,Runway,Creative,auth,0,,evidence,Sign-in (CNAME to WorkOS)
+docs.dev.runwayml.com,Runway,Runway,Creative,web,0,https://docs.dev.runwayml.com,documented,Runway API developer docs
+www.runwayml.com,Runway,Runway,Creative,web,0,,evidence,Redirects to runwayml.com
+v.runwayml.com,Runway,Runway,Creative,telemetry,0,,low,Returns an empty 204 to any origin; likely an event collector
 *.runwayml.com,Runway,Runway,Creative,other,0,,hostname,Unlisted subdomain; review
